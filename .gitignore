@@ -1,0 +1,16 @@
+# 本地配置（含 API Key，切勿提交）
+config.ini
+
+# 日志与缓存
+translator.log
+*.log
+__pycache__/
+*.py[cod]
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 浏览器登录配置（含 WhatsApp/Edge 会话数据）
+whatsapp_profile/

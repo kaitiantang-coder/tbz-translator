@@ -1,0 +1,14 @@
+# tbz翻译器 运行依赖（Python 3.10+）
+# 注意: 微信版需要 wxauto（已从 PyPI 下架，源码放项目目录 wxauto.zip 由 build.bat 处理）；
+#       WhatsApp 版不需要 wxauto，使用 Selenium 驱动 Chrome 操作 web.whatsapp.com。
+PyQt6>=6.7.0
+langdetect>=1.0.9
+openai>=1.30.0
+pyperclip>=1.8.2
+comtypes>=1.2.1
+pywin32>=306
+Pillow>=10.0.0
+selenium>=4.20.0
+
+# 打包工具（仅打包时需要）
+pyinstaller>=6.0
